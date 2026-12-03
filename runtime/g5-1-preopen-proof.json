@@ -8,15 +8,15 @@
     "session_state": "TRADING_DAY"
   },
   "errors": [],
-  "generated_at": "2026-12-01T21:58:19.177993Z",
+  "generated_at": "2026-12-03T03:10:59.219189Z",
   "nifty": {},
   "point_12": {
-    "observed_at_ist": "2026-12-02T03:28:19.178002+05:30",
+    "observed_at_ist": "2026-12-03T08:40:59.219197+05:30",
     "session_state": "TRADING_DAY",
     "status": "NOT_DUE",
     "verification_required": true
   },
   "schema": "MDOS_G5_1_PREOPEN_PROOF_V2",
   "stocks": {},
-  "target_date_ist": "2026-12-02"
+  "target_date_ist": "2026-12-03"
 }
