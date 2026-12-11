@@ -1,9 +1,10 @@
 {
   "point_12": {
-    "status": "NOT_DUE",
-    "session_state": "TRADING_DAY",
-    "verification_required": true,
-    "observed_at_ist": "2026-12-11T00:27:23.706117+05:30"
+    "status": "NON_TRADING_DAY",
+    "session_state": "WEEKEND",
+    "verification_required": false,
+    "canonical_expected": false,
+    "checked_at": "2026-12-11T20:09:03.800412Z"
   },
   "errors": []
 }
